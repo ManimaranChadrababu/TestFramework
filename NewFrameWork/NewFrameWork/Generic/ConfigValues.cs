@@ -10,8 +10,8 @@ namespace NewFrameWork.Generic
     {  
         public string Browser { get; set; }
         public string BrowserType { get; set; }
-        public string FFDriverPath { get; set; }
-        public string ChromeDriverPath { get; set; }
+        public string FFDriverPath => @"Drivers\geckodriver.exe";
+        public string ChromeDriverPath => @"Drivers\chromedriver.exe";
         public string IEDriverPath { get; set; }
         public string AppURL { get; set; }
     }
